@@ -2,7 +2,7 @@
 
 Juego de estilo Game Boy Advance para aprender lógica formal con el **cálculo axiomático de Hilbert**. Es la hermana de Lógica Advance: los mismos diez mundos y la misma guía, Minerva la lechuza, pero en vez de deducción natural estilo Fitch las pruebas son derivaciones de Hilbert: axiomas, modus ponens y pocas reglas más. Solo en español.
 
-**Jugar:** https://ontoterrorist.github.io/logica-axiomatica/
+**Jugar:** https://onto-studio.github.io/logica-axiomatica/
 
 | Mundo | Lógica | Cálculo |
 |---|---|---|
